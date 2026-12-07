@@ -1,8 +1,9 @@
 {
   "pack": {
     "description": "Share items in chat! Type \"/trigger chatitem\"",
-    "max_format": 121,
+    "max_format": 129,
     "min_format": 71,
+    "supported_formats": [71,81],
     "pack_format": 71
   }
 }

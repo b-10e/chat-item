@@ -1,6 +1,6 @@
 $tellraw @a [\
     {"text":"<"},{"selector":"@s"},{"text":"> "},\
-    {"text":"[","color":"dark_gray"},\
+    {"text":"[","color":"gray"},\
     {\
         "storage":"xz.chatitem:temp","nbt":"name","interpret":true,\
         "hover_event":{\
@@ -9,5 +9,5 @@ $tellraw @a [\
             "components":$(components)\
         }\
     },\
-    {"text":"]","color":"dark_gray"}\
+    {"text":"]","color":"gray"}\
 ]
